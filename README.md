@@ -92,6 +92,3 @@ openssl扩展
  
   wxwork_finance_sdk.php
 
- Alipay
- 
- <img src="https://github.com/pangdahua/php7-wxwork-finance-sdk/blob/sponsor/imgs/Alipay.png" width="230" height="230" />
